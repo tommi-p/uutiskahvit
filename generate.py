@@ -31,6 +31,9 @@ OUTPUT_DIR = "data"
 VOICE_NOORA = "fi-FI-NooraNeural"
 VOICE_HARRI = "fi-FI-HarriNeural"
 
+PRIMARY_MODEL = "gemini-3.5-flash-lite"
+FALLBACK_MODELS = ["gemini-2.5-flash-lite", "gemini-2.5-flash"]
+
 
 class DialogueTurn(BaseModel):
     speaker: str = Field(description="Joko 'Noora' tai 'Harri'")
@@ -153,31 +156,110 @@ def generate_script(articles: list[dict]) -> EpisodeScript:
     {json.dumps(articles, ensure_ascii=False, indent=2)}
     """
 
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=EpisodeScript,
-            temperature=0.5,
-            max_output_tokens=8192,
-        ),
+    config = types.GenerateContentConfig(
+        response_mime_type="application/json",
+        response_schema=EpisodeScript,
+        temperature=0.5,
+        max_output_tokens=8192,
     )
-    return EpisodeScript.model_validate_json(response.text)
+
+    last_error = None
+
+    # 1. Yritetään ensisijaista mallia 3 kertaa
+    for attempt in range(1, 4):
+        try:
+            print(f"Generoidaan käsikirjoitus ({PRIMARY_MODEL}, yritys {attempt}/3)...")
+            response = client.models.generate_content(
+                model=PRIMARY_MODEL,
+                contents=prompt,
+                config=config,
+            )
+            return EpisodeScript.model_validate_json(response.text)
+        except Exception as e:
+            last_error = e
+            print(f"Virhe mallilla {PRIMARY_MODEL} (yritys {attempt}/3): {e}")
+            if attempt < 3:
+                time.sleep(10)
+
+    # 2. Vaihdetaan varamalleihin jos ensisijainen malli oli ruuhkautunut
+    for fallback_model in FALLBACK_MODELS:
+        try:
+            print(f"Vaihdetaan varamalliin: {fallback_model}...")
+            response = client.models.generate_content(
+                model=fallback_model,
+                contents=prompt,
+                config=config,
+            )
+            return EpisodeScript.model_validate_json(response.text)
+        except Exception as e:
+            last_error = e
+            print(f"Virhe varamallilla {fallback_model}: {e}")
+            time.sleep(5)
+
+    raise RuntimeError(f"Kaikki mallit epäonnistuivat. Viimeisin virhe: {last_error}")
+
+
+def clean_speech_text(text: str) -> str:
+    cleaned = re.sub(r"[*#_`~<>|\\/]", " ", text)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    return cleaned
+
+
+async def synthesize_turn(text: str, primary_voice: str, fallback_voice: str, is_noora: bool) -> bytes:
+    voices_to_try = [
+        (primary_voice, "+0%" if is_noora else "-2%", "+0Hz" if is_noora else "-2Hz"),
+        (primary_voice, "+0%", "+0Hz"),
+        (fallback_voice, "+0%", "+0Hz"),
+        (fallback_voice, "+0%", "+0Hz"),
+    ]
+
+    last_err = None
+    for attempt, (voice, rate, pitch) in enumerate(voices_to_try, start=1):
+        try:
+            chunk_buffer = io.BytesIO()
+            communicate = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch)
+            async for chunk in communicate.stream():
+                if chunk["type"] == "audio":
+                    chunk_buffer.write(chunk["data"])
+            data = chunk_buffer.getvalue()
+            if data:
+                return data
+        except Exception as e:
+            last_err = e
+            print(f"TTS-yritys {attempt}/4 äänellä {voice} epäonnistui: {e}")
+            await asyncio.sleep(2 * attempt)
+
+    # Viimeinen hätävara: gTTS, jos asennettuna
+    try:
+        from gtts import gTTS
+        print("Käytetään gTTS-varasynteesiä tälle repliikille...")
+        tts = gTTS(text=text, lang="fi")
+        buf = io.BytesIO()
+        tts.write_to_fp(buf)
+        return buf.getvalue()
+    except Exception:
+        raise RuntimeError(f"Puhesynteesi epäonnistui kaikilla yrityksillä: {last_err}")
 
 
 async def generate_mp3(dialogue: list[DialogueTurn], output_path: str) -> None:
     audio_buffer = io.BytesIO()
-    for turn in dialogue:
-        is_noora = turn.speaker.strip().lower().startswith("noora")
-        voice = VOICE_NOORA if is_noora else VOICE_HARRI
-        rate = "+0%" if is_noora else "-2%"
-        pitch = "+0Hz" if is_noora else "-2Hz"
+    total = len(dialogue)
 
-        communicate = edge_tts.Communicate(turn.text, voice, rate=rate, pitch=pitch)
-        async for chunk in communicate.stream():
-            if chunk["type"] == "audio":
-                audio_buffer.write(chunk["data"])
+    for idx, turn in enumerate(dialogue, start=1):
+        clean_text = clean_speech_text(turn.text)
+        if not clean_text:
+            continue
+
+        is_noora = turn.speaker.strip().lower().startswith("noora")
+        primary_voice = VOICE_NOORA if is_noora else VOICE_HARRI
+        fallback_voice = VOICE_HARRI if is_noora else VOICE_NOORA
+
+        print(f"Generoidaan ääntä: repliikki {idx}/{total} ({turn.speaker})...")
+        turn_audio = await synthesize_turn(clean_text, primary_voice, fallback_voice, is_noora)
+        audio_buffer.write(turn_audio)
+
+        # Pieni tauko repliikkien välissä estää Microsoftin rate-limitin (1006)
+        await asyncio.sleep(0.8)
 
     with open(output_path, "wb") as f:
         f.write(audio_buffer.getvalue())
