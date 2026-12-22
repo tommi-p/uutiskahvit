@@ -14,20 +14,20 @@
       <itunes:category text="Daily News" />
     </itunes:category>
     <item>
-      <title>21.12.2026: Uutiskahvit kahdentenakymmenentenäensimmäisenä joulukuuta</title>
+      <title>22.12.2026: Uutiskahvit tiistaina 22. joulukuuta 2026</title>
       <description>Päivän 7 tärkeintä uutista:
 
-1. Vähävaraisten lasten lahjatoiveet (Yle Luetuimmat) – Hyväntekeväisyysyhdistys Hopen toivepuissa on ollut kalliita lahjatoiveita, jotka ovat herättäneet keskustelua. Järjestö muistuttaa kalliiden toiveiden olevan harvinaisia.
-2. Krimin silta vaurioitui (Yle Luetuimmat) – Ukraina teki laajan iskun Krimin siltaan, minkä seurauksena tukipilarit kärsivät pahoja vaurioita. Asiantuntijoiden mukaan Krimin sotilaallinen arvo heikkenee entisestään.
-3. Koulukiusaaminen toi tuomiot (Yle Luetuimmat) – Varsinais-Suomen käräjäoikeus tuomitsi yksitoista nuorta pitkään jatkuneesta koulukiusaamisesta. Tapauksen uhrin isä toivoo tuomioiden herättävän yhteiskunnallista keskustelua.
-4. Asemavisa ja joululiikenne (Yle Luetuimmat) – Suomessa matkustetaan joulun alla miljoonia kertoja julkisilla liikennevälineillä. Yle julkaisi teemaan sopivan asemavisan.
-5. Mantan joulutorin ahdinko (Yle Luetuimmat) – Helsingin Mantan joulutorilla on vain vähän toimijoita ja asiakkaita verrattuna viereisiin suuriin markkinoihin. Yrittäjät pelkäävät tekevänsä tappiota.
-6. Jääkiekkoskandaali ja uusi liiga (Yle Luetuimmat) – Kuusi SM-liigaseuraa ilmoitti irtaantuvasta liigasta perustamalla uuden sarjan. Aihe nostatti rajun sanaharkan A-studiossa.
-7. Postikortti saapui 35 vuotta myöhässä (Yle Luetuimmat) – Vuonna yhdeksänkymmentäkaksi lähetetyt postikortit saapuivat perille Yle Jyväskylään. Posti pitää tapausta äärimmäisen harvinaisena inhimillisenä virheenä.</description>
-      <pubDate>Mon, 21 Dec 2026 22:12:11 +0000</pubDate>
-      <guid isPermaLink="false">uutiskahvit-2026-12-21-1797891131</guid>
-      <enclosure url="https://tommi-p.github.io/uutiskahvit/data/jakso.mp3?v=2026-12-21" length="1992528" type="audio/mpeg" />
-      <itunes:duration>235</itunes:duration>
+1. Krimin silta vaurioitui pahoin (Yle Luetuimmat) – Ukraina iski Krimin rautatiesiltaan sadoilla drooneilla ja ohjuksilla viikonloppuna. Vaikka silta ei romahtanut, sen tukipilarit kärsivät pahoja vaurioita. Asiantuntijoiden mukaan Krimin sotilaallinen arvo on laskussa ja Venäjän huolto vaarassa.
+2. Yrittäjä otti riskin Mantan joulutorilla (Yle Luetuimmat) – Helsingin Mantan joulutorilla on vain kuusi toimijaa eli puolet vähemmän kuin viime vuonna. Vieressä sijaitseva Senaatintorin Tuomaan markkinat vetää kaikki asiakkaat. Yrittäjät pelkäävät myynnin jäävän tappiolliseksi.
+3. Jääkiekkoskandaali ja uusi liiga (Yle Luetuimmat) – Kuusi SM-liigaseuraa ilmoitti irtaantuvansa sarjasta ja perustavansa uuden huippusarjan. Kiekko-Espoon omistaja Timo Ahopelto vakuuttaa uuden sarjan aloittavan varmasti ensi syksynä. SM-liiga ja monet fanit ovat tuominneet hankkeen voimakkaasti.
+4. Silmälasit voivat olla bakteeripesä (Ilta-Sanomat) – Suomalaisessa laboratoriotestissä selvisi, että yli kolmasosasta arkikäytössä olleista silmälaseista löytyi vieraita bakteereja. Mukana oli jopa virtsatieinfektio- ja ruokamyrkytysbakteereja. Laseja tulisikin puhdistaa nykyistä huolellisemmin.
+5. USA:n kongressi hyväksyi sirurajoitukset (Yle Pääuutiset) – Yhdysvaltain kongressi hyväksyi yksimielisesti lakiesityksen, jolla rajoitetaan siruteknologian vientiä Kiinaan. Tavoitteena on estää kehittyneiden tekoälysirujen päätyminen luvattomasti kilpailijalle. Laki vaatii vielä presidentin allekirjoituksen.
+6. Ruskeasuon Teboil purettu (Ilta-Sanomat) – Helsingin legendaarinen Ruskeasuon Teboil on nyt revitty maan tasalle. Huoltoasema palveli autoilijoita 1960-luvulta lähtien, mutta tontin vuokrasopimuksen päätyttyä rakennukset määrättiin purettavaksi vuoden loppuun mennessä.
+7. Makwan Amirkhanin oikeudenkäynti jatkuu (Ilta-Sanomat) – Vapaaottelija Makwan Amirkhanin ja laulaja Mira Luodin välinen seksuaalirikosjuttu on loppusuoralla. Espoon oikeustalolla kuullaan viimeisenä päivänä todistajina muun muassa ohjaajia ja malli Sara Chafakia.</description>
+      <pubDate>Tue, 22 Dec 2026 04:39:49 +0000</pubDate>
+      <guid isPermaLink="false">uutiskahvit-2026-12-22-1797914389</guid>
+      <enclosure url="https://tommi-p.github.io/uutiskahvit/data/jakso.mp3?v=2026-12-22" length="1784880" type="audio/mpeg" />
+      <itunes:duration>207</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
