@@ -27,6 +27,9 @@ RSS_FEEDS = [
 
 HOURS_LIMIT = 14
 NEWS_COUNT = 7
+WEEKDAYS_FI = [
+    "maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai", "sunnuntai",
+]
 OUTPUT_DIR = "data"
 VOICE_NOORA = "fi-FI-NooraNeural"
 VOICE_HARRI = "fi-FI-HarriNeural"
@@ -131,7 +134,9 @@ def fetch_news() -> list[dict]:
 
 def generate_script(articles: list[dict]) -> EpisodeScript:
     client = genai.Client()
-    today_str = datetime.date.today().strftime("%d.%m.%Y")
+    today = datetime.date.today()
+    # Viikonpäivä annetaan valmiina, jotta malli ei arvaa sitä väärin.
+    today_str = f"{WEEKDAYS_FI[today.weekday()]} {today.strftime('%d.%m.%Y')}"
 
     prompt = f"""
     Tänään on {today_str}.
