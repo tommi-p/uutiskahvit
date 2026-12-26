@@ -1,46 +1,52 @@
 {
-  "updated_at": "2026-12-25T10:13:00.945207+00:00",
-  "date_label": "25.12.2026",
+  "updated_at": "2026-12-26T06:46:47.131584+00:00",
+  "date_label": "26.12.2026",
   "voice": "Noora & Harri (Neural)",
-  "word_count": 337,
-  "episode_title": "Uutiskahvit perjantaina 25.12.2026",
-  "script": "Noora: Hyvää huomenta ja tervetuloa kuuntelemaan päivän tuoreimpia uutisia Uutiskahvit-podcastista. Tänään perjantaina joulupäivänä käymme läpi viikon polttavimmat puheenaiheet aina kulttuurista ulkopolitiikkaan asti. Luvassa on mielenkiintoinen katsaus maailman tapahtumiin, joten mukavan kahvikupillisen äärelle on mukava asettua.\n\nHarri: Aivan niin, Noora, luvassa on todella monipuolinen kattaus päivän tärkeitä aiheita. Aloitetaan heti kulttuuriuutisilla, sillä Ylen data-analyysi paljastaa maailmanluokan supertähtien karttavan nykyään Suomea. Musiikkialan megatähdet keskittävät kiertueitaan harvoihin suurkaupunkeihin kustannussyistä, ja myös Spotify-aikakausi on muuttanut artistien taloudellisia toimintatapoja. Live Nationin mukaan Suomessa on kyllä yhä paljon tapahtumia, mutta maamme syrjäinen sijainti ja suljettu itäraja vähentävät artistien kiinnostusta.\n\nNoora: Seuraavaksi luodaan katsaus kotioloihin, sillä sisustussuunnittelijat muistuttavat suomalaisten valaisutottumuksista. Ylen uutisen mukaan moni luottaa edelleen pelkkään yhteen kirkkaaseen yleisvaloon kotonaan. Asiantuntijat suosittelevat jakamaan valaistuksen useampaan elementtiin luonnon esimerkin mukaisesti. Tasapainoinen ja illalla himmenevä valo tukee nimittäin tutkitusti sekä silmien hyvinvointia että hyvää unta.\n\nHarri: Sitten siirrytään turvallisuuspolitiikkaan, sillä Ylen hankkimat satelliittikuvat paljastavat Venäjän sijoittaneen uuden ydinsukellusveneen Kuolan niemimaalle. Perm-niminen alus on ensimmäinen Jasen-M-luokan alus, joka on varustettu yli viisi kertaa ääntä nopeammilla Tsirkon-risteilyohjuksilla. Satelliittikuvista näkyvät myös Severodvinskin sotasataman suojapuomit, joilla varaudutaan erilaisiin meriuhkiin.\n\nNoora: Kotimaasta saatiin aamulla myös huolestuttavia uutisia, kun Jyväskylässä omakotitalo syttyi vakavaan tulipaloon Kangaskadulla. Pelastuslaitos sai hälytteen paikalle noin kello viideltä aamulla, ja pelastustyöt ovat parhaillaan käynnissä. Paikan päällä olevien tietojen mukaan talon kattorakenteita on jouduttu purkamaan ja tilanteesta aiheutuu sankkaa savua lähialueelle.\n\nHarri: Kansainvälisessä politiikassa Yhdysvaltain tuleva presidentti Donald Trump on hyväksymkimässä uuden lain tekoälysirujen viennin rajoittamisesta. Vaikka Trump on itse arvostellut esitystä mahdollisten ongelmien vuoksi, hän aikoo allekirjoittaa sen. Kiina on jo ehtinyt varoittaa vastaavilla toimilla vastustavansa päätöstä, mikä saattaa kiihdyttää maiden välistä kauppasotaa.\n\nNoora: Katsotaan vielä lopuksi urheilumaailman puolelle, jossa Ilta-Sanomat kertoo tennistähti Harri Heliövaaran avaavan tuntojaan MTV:n haastattelussa. Heliövaaran ja Henry Pattenin menestyksekäs yhteistyö päättyi täysin yllättäen marraskuussa, ja tilanne on herättänyt paljon keskustelua lajin piirissä. Heliövaara on kuitenkin jo löytänyt uuden peliparin britti Julian Cashista tulevaa kautta varten.\n\nHarri: Olipa kyseessä sitten huippu-urheilu, valaistusratkaisut tai kansainvälinen politiikka, maailma ei pysähdy pyhien jälkeenkään. Kiitos teille kaikille, että kuuntelitte tämän aamun uutiskatsauksen. Toivottavasti kahvisi maistui hyvältä ja olet valmis ottamaan vastaan tämän kauniin perjantaipäivän haasteet.",
+  "word_count": 631,
+  "episode_title": "Uutiskahvit: Joulun ajan poikkeukselliset tapahtumat, turvallisuus ja ajankohtaiset puheenaiheet",
+  "script": "Noora: Huomenta kaikille kuuntelijoille ja oikein rauhallista lauantaita sekä tapaninpäivää. Tänään on kahdeskymmeneskuudes joulukuuta vuonna kaksituhatta kakskymmentäkuusi, ja meillä on studiolla tarjolla kuumaa kahvia. Käymme tässä lähetyksessä läpi kuluneen jouluviikon tärkeimmät uutiset kotimaasta ja maailmalta.\n\nHarri: Huomenta vain minunkin puolestani kaikille kahvikuppien ääressä oleville kuulijoille. Viikko on ollut poikkeuksellisen dramaattinen ja pitänyt sisällään todella isoja turvallisuusuutisia, joista on pakko aloittaa. Otetaan heti ensimmäisenä käsittelyyn Suomen ilmatilaa kohdannut vakava välikohtaus.\n\nNoora: Yle Luetuimmat uutisoi, että Suomen ilmavoimat ampui keskiviikkona alas venäläisen H-seitsemänsataaYksi-risteilyohjuksen Pyhäjärvellä Pohjois-Pohjanmaalla. Valtiojohto ja viranomaiset ovat korostaneet tiedotustilaisuuksissa, että toistaiseksi ei ole olemassa mitään perusteita olettaa ohjuksen päätyneen Suomen alueelle tahallisesti. Keskusrikospoliisi tutkii tapausta törkeänä yleisvaaran tuottamuksena.\n\nHarri: Helsingin Sanomat on taustoittanut, että ohjus oli suuntaamassa suoraan kohti Haapajärven asevarikkoa, minkä vuoksi sen torjuminen oli välttämätön toimenpide ihmisten ja sotilaskohteiden suojelemiseksi. Ilmatorjunta-asiantuntijoiden mukaan tällainen harhautuminen voi johtua joko teknisestä viasta tai väärin ohjelmoiduista maalikoordinaateista. Venäjän poliittinen johto on pitänyt tapauksessa täydellistä radiohiljaisuutta.\n\nNoora: Toisena aiheena pysytellään aivan samoissa turvallisuusteemoissa, sillä Yle ja Ilta-Sanomat kertovat uudesta epäillystä ilmatilaloukkauksesta perjantai-iltana. Pääesikunnan vahvistuksen mukaan Turun ja Tampereen yläpuolella havaitut Hornetit liittyivät suoraan Porvoon edustalla tapahtuneeseen uuteen alueloukkaukseen. Tapaus on nostanut esiin kysymyksiä siitä, miten laajasti Venäjä testaa Euroopan rajoja.\n\nHarri: Rajavartiolaitos vastaa nyt kyseisen tapauksen esitutkinnasta ja tiedottaa tuloksista tutkinnan valmistuttua. Puolustusministeri Antti Häkkänen on vakuuttanut tiedotteessaan, että Suomi suhtautuu kaikkiin tällaisiin alueloukkauksiin äärimmäisen vakavasti. Vastaavanlaisia jännitteitä on nähty syksyn aikana myös muualla Euroopassa, kuten Puolassa ja Romaniassa.\n\nNoora: Kolmantena uutisena siirrytään kansainvälisestä turvallisuudesta kotimaan politiikkaan ja Ilta-Sanomien perinteiseen ministeripörssiin. Kyselyyn vastasi tuhat suomalaista marraskuun lopun ja joulukuun alun välisenä aikana, ja vastaukset antavat mielenkiintoisen kuvan siitä, miten kansa arvioi hallituksen ministereitä. Kärkisijoilla jatkavat tutut nimet.\n\nHarri: Puolustusministeri Antti Häkkänen ja ulkoministeri Elina Valtonen pitävät kärkipaikkoja jo neljättä vuotta peräkkäin erinomaisilla arvosanoilla. Toisaalta pääministeri Petteri Orpo sai hallituskautensa tähän mennessä heikoimman arvosanan, ja sosiaali- ja terveysministeri Wille Rydman jäi kyselyn viimeiseksi arvosanalla viisi pilkku kuusi.\n\nNoora: Neljäntenä aiheena käsittelemme syvästi koskettavaa inhimillistä tarinaa, josta Yle Luetuimmat kirjoittaa. Oululaisäiti arvostelee julkisesti nuorten huumeriippuvuuksien hoitoa sen jälkeen, kun hänen pitkään huumeiden kanssa kamppaillut poikansa menehtyi kotiinsa tammikuussa. Äiti kaipasi hoidon aikana kipeästi pysyvää keskusteluapua lääkkeiden sijaan.\n\nHarri: Päihdejärjestöt vahvistavat, että hoidon katkot ja liian lyhyet kuntoutusjaksot ovat suuria sudenkuoppia suomalaisessa terveydenhuollossa. Tilanne on vakava, sillä Suomessa menehtyi huumeisiin ennätykselliset kolmesataa kolmekymmentäkolme ihmistä vuonna kaksituhatta viisikymmentä, mikä herättää valtavasti huolta asiantuntijoiden keskuudessa.\n\nNoora: Viidentenä aiheena siirrytään hieman keveämpiin ja viihteellisempiin tunnelmiin, sillä Ilta-Sanomat kertoo Aku Ankan legendaarisesta piirtäjästä Carl Barksista. Barks loi unohtumattomimmat joulutarinansa siitä huolimatta, että hän ei omien sanojensa mukaan pitänyt joulusta lainkaan. Hänen tarinansa purivat usein syvään suomalaiseen mielenmaisemaan.\n\nHarri: Asiantuntijoiden mukaan Barksin tarinoiden suola oli siinä, etteivät ne olleet sievistelyä vaan pilkkasivat hauskasti joulun viettoon usein liittyvää tekopyhyyttä. Esimerkiksi eräs hänen joulutarinoistaan joutui aikoinaan Disneyn taholta rankan väkivaltaisuuden vuoksi pitkäksi aikaa sensuuriin ja hyllytetyksi vuosikymmeniksi ennen uudelleen julkaisemistaan.\n\nNoora: Kuudentena aiheena otetaan katsaus urheilumaailmaan ja nuorten jääkiekkoon. Ilta-Sanomat uutisoi, että Kansainvälinen jääkiekkoliitto on antanut slovakialaispelaaja Lukas Tomkalle peräti viiden ottelun pelikiellon aivan nuorten MM-turnauksen kynnyksellä Kanadassa.\n\nHarri: Tomka taklasi harjoitusottelussa norjalaista Casper Kjölmoenia erittäin rumasti selkään, minkä seurauksena norjalaispelaaja lensi pää edellä laitaan ja vietiin suoraan sairaalahoitoon. Tapaus on herättänyt suurta järkytystä kansainvälisessä kiekkoväessä, ja pelikielto saattaa pitää Tomkan sivussa koko lopputurnauksen ajan.\n\nNoora: Seitsemäntenä ja viimeisenä aiheena palaamme vielä laajempaan turvallisuuteen ja tarkastellaan digitaalisia uhkia. Ilta-Sanomat kertoo Australiasta, jossa suuri Woolworths-kauppaketju joutui vakavien kyberhyökkäysten kohteeksi ja joutui ajamaan alas omat järjestelmänsä.\n\nHarri: Isku johti siihen, että kauppojen hedelmä- ja vihanneshyllyt ammottavat tyhjillään ja miljoonien tavallisten ihmisten arki meni totaalisesti sekaisin. Tämä toimii karuna muistutuksena siitä, että kyberturvallisuus on elintärkeä asia kaikkialla maailmassa, eikä mikään maa tai yritys ole nykymaailmassa immuuni tällaisille vakaville uhille.\n\nNoora: Siinä olivat tämän tapaninpäivän aamun tärkeimmät uutiset ja mielenkiintoiset taustat. Toivottavasti näistä riittää antoisaa pohdintaa, ajatuksia ja keskustelua omiin kahvipöytiinne ympäri Suomea.\n\nHarri: Aivan varmasti riittää. Nauttikaa rauhallisesta pyhäpäivästä perheidenne parissa, ulkoilkaa ja pitäkää huolta toisistanne. Palaamme taas huomenna aamulla uusien mielenkiintoisten aiheiden merkeissä, kuulemisiin.",
   "items": [
     {
-      "title": "Supertähdet karttavat Suomea",
+      "title": "Venäläiskoneen epäillään loukanneen Suomen ilmatilaa",
       "source": "Yle Luetuimmat",
-      "summary": "Ylen data-analyysi paljastaa kansainvälisten megatähtien jättävän Suomen kiertueidensa ulkopuolelle. Taustalla vaikuttavat artistien uudet kiertuemallit, taloudelliset tekijät sekä maantieteellinen syrjäisyys.",
-      "url": "https://yle.fi/a/74-20254116?origin=rss"
+      "summary": "Pääesikunta vahvistaa, että Turussa ja Tampereella havaitut Hornetit liittyivät Porvoon epäiltyyn ilmatilaloukkaukseen. Puolustusministeri Antti Häkkänen kertoo asian tutkinnan alkaneen välittömästi.",
+      "url": "https://yle.fi/a/74-20264022?origin=rss"
     },
     {
-      "title": "Valaistusvirheet suomalaiskodeissa",
+      "title": "Analyysi: Venäjä kokeilee, missä kulkee raja uuden sodan syttymiseen",
       "source": "Yle Luetuimmat",
-      "summary": "Sisustussuunnittelijat muistuttavat, että moni suomalainen luottaa yhä pelkkään yleisvaloon. Monipuolisempi valaistus parantaisi asumisviihtyvyyttä ja tukisi jaksamista.",
-      "url": "https://yle.fi/a/74-20261670?origin=rss"
+      "summary": "Venäjän-kirjeenvaihtaja Mika Hentunen analysoi Venäjän viimeaikaisia hybridihyökkäyksiä ja ohjusvälikohtauksia. Euroopan maiden taloudet ja turvallisuus ovat kovassa paineessa jatkuvien provokaatioiden vuoksi.",
+      "url": "https://yle.fi/a/74-20264020?origin=rss"
     },
     {
-      "title": "Venäjän uusi ydinsukellusvene",
-      "source": "Yle Luetuimmat",
-      "summary": "Satelliittikuvat näyttävät Venäjän uuden Perm-ydinsukellusveneen saapumisen Kuolan niemimaalle. Alus on varustettu edistyneillä hypersoonisilla risteilyohjuksilla.",
-      "url": "https://yle.fi/a/74-20262723?origin=rss"
-    },
-    {
-      "title": "Omakotitalon tulipalo Jyväskylässä",
-      "source": "Yle Luetuimmat",
-      "summary": "Jyväskylän Kangaskadulla syttyi perjantaiaamuna raju tulipalo omakotitalossa. Pelastuslaitos on purkanut kattorakenteita ja tehnyt raivaustöitä kohteessa.",
-      "url": "https://yle.fi/a/74-20263987?origin=rss"
-    },
-    {
-      "title": "Trump hyväksyy sirurajoitukset",
-      "source": "Yle Pääuutiset",
-      "summary": "Yhdysvaltain tuleva presidentti Donald Trump vahvistaa lain tekoälysirujen viennin rajoittamisesta. Kiina on jo varoittanut vastatoimista.",
-      "url": "https://yle.fi/a/74-20263991?origin=rss"
-    },
-    {
-      "title": "Harri Heliövaaran yllättävä ero",
+      "title": "Kansa arvioi ministerit: Wille Rydmanille hyytävä tulos",
       "source": "Ilta-Sanomat",
-      "summary": "Tennistähti Harri Heliövaara kertoo MTV:n haastattelussa shokkiyllätyksestä, kun Henry Patten ilmoitti yhteistyön päättymisestä. Heliövaara jatkaa kauttaan uuden parin kanssa.",
-      "url": "https://www.is.fi/tennis/art-2000012498474.html"
+      "summary": "Ilta-Sanomien ministeripörssissä puolustusministeri Antti Häkkänen ja ulkoministeri Elina Valtonen jatkavat kärjessä. Pääministeri Petteri Orpo sai hallituskautensa heikoimman arvion.",
+      "url": "https://www.is.fi/politiikka/art-2000012468944.html"
+    },
+    {
+      "title": "Urheilullisen pojan käytös muuttui, ja pian äiti sai tietää huumeriippuvuudesta",
+      "source": "Yle Luetuimmat",
+      "summary": "Oululaisäiti arvostelee poikansa huumeriippuvuuden hoitoa, joka päättyi nuoren kuolemaan. Järjestöjen mukaan nykyhoidossa on vakavia sudenkuoppia ja katkoja.",
+      "url": "https://yle.fi/a/74-20257981?origin=rss"
+    },
+    {
+      "title": "Naapuri tunki hanurin Aku Ankan kitaan – sarja hyllytettiin vuosikymmeniksi",
+      "source": "Ilta-Sanomat",
+      "summary": "Carl Barksin legendaariset Aku Ankka -joulutarinat sisälsivät piikikästä huumoria. Disney-yhtiö sensuroi yhden suosituista tarinoista pitkäksi aikaa liiallisen rajuuden vuoksi.",
+      "url": "https://www.is.fi/viihde/art-2000012442780.html"
+    },
+    {
+      "title": "Nyt mäjähti iso pelikielto nuorten MM-kisojen alla",
+      "source": "Ilta-Sanomat",
+      "summary": "Slovakialainen Lukas Tomka sai viiden ottelun pelikiellon taklattuaan norjalaista Casper Kjölmoenia rumasti selkään. Norjalaispelaaja vietiin tilanteen jälkeen sairaalaan.",
+      "url": "https://www.is.fi/jaakiekko/art-2000012503055.html"
+    },
+    {
+      "title": "Kaaos Australiassa: Kaupan hyllyt tyhjinä kyberhyökkäysten seurauksena",
+      "source": "Ilta-Sanomat",
+      "summary": "Laaja kyberhyökkäysten aalto sekoitti arjen Australiassa ja lamautti Woolworths-kauppaketjun järjestelmät. Tapaus osoittaa digitaalisen turvallisuuden haavoittuvuuden kaikkialla.",
+      "url": "https://www.is.fi/digitoday/art-2000012493882.html"
     }
   ]
 }
